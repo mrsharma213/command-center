@@ -1,6 +1,6 @@
 {
-  "total": 997,
-  "last_updated": "2026-11-24T10:03:05.115Z",
+  "total": 998,
+  "last_updated": "2026-12-02T18:02:46.522Z",
   "captures": [
     {
       "email": "jet+test@nik.co",
@@ -7977,6 +7977,14 @@
       "referrer": "",
       "ip": "84.15.217.195",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+    },
+    {
+      "email": "cacahbf25@gmail.com",
+      "ts": "2026-12-02T18:02:46.086Z",
+      "source": "web",
+      "referrer": "",
+      "ip": "67.159.227.250",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
     }
   ]
 }
