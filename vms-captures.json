@@ -1,6 +1,6 @@
 {
-  "total": 998,
-  "last_updated": "2026-12-02T18:02:46.522Z",
+  "total": 999,
+  "last_updated": "2026-12-03T20:51:15.323Z",
   "captures": [
     {
       "email": "jet+test@nik.co",
@@ -7985,6 +7985,14 @@
       "referrer": "",
       "ip": "67.159.227.250",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    },
+    {
+      "email": "gschiehle@gmail.com",
+      "ts": "2026-12-03T20:51:14.640Z",
+      "source": "web",
+      "referrer": "",
+      "ip": "213.35.182.242",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
     }
   ]
 }
