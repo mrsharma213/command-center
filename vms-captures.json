@@ -1,6 +1,6 @@
 {
-  "total": 1000,
-  "last_updated": "2026-12-04T21:42:07.676Z",
+  "total": 1001,
+  "last_updated": "2026-12-06T18:09:51.225Z",
   "captures": [
     {
       "email": "jet+test@nik.co",
@@ -8001,6 +8001,14 @@
       "referrer": "",
       "ip": "95.111.103.99",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+    },
+    {
+      "email": "guilherme.alvares@melgo.co",
+      "ts": "2026-12-06T18:09:50.796Z",
+      "source": "web",
+      "referrer": "",
+      "ip": "189.46.244.150",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
     }
   ]
 }
