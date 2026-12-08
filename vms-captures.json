@@ -1,6 +1,6 @@
 {
-  "total": 1001,
-  "last_updated": "2026-12-06T18:09:51.225Z",
+  "total": 1002,
+  "last_updated": "2026-12-08T15:49:14.939Z",
   "captures": [
     {
       "email": "jet+test@nik.co",
@@ -8008,6 +8008,14 @@
       "source": "web",
       "referrer": "",
       "ip": "189.46.244.150",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    },
+    {
+      "email": "yassinenagati2@gmail.com",
+      "ts": "2026-12-08T15:49:14.430Z",
+      "source": "web",
+      "referrer": "",
+      "ip": "197.1.208.38",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
     }
   ]
